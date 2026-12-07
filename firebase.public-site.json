@@ -1,0 +1,123 @@
+{
+  "hosting": {
+    "site": "bharat-patni-public",
+    "public": "public-site",
+    "ignore": [
+      "**/.*",
+      "**/node_modules/**",
+      "assets/portrait.jpg"
+    ],
+    "trailingSlash": true,
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "DENY"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=(), payment=()"
+          }
+        ]
+      },
+      {
+        "source": "/assets/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public,max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/",
+        "headers": [
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; frame-src https://maps.google.com https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+          }
+        ]
+      },
+      {
+        "source": "/!(account|pay)/**",
+        "headers": [
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; frame-src https://maps.google.com https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+          }
+        ]
+      },
+      {
+        "source": "/account/**",
+        "headers": [
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'none'; script-src 'self' https://www.gstatic.com; style-src 'self'; img-src 'self' https://app.bharatpatni.com; connect-src 'self' https://identitytoolkit.googleapis.com https://www.googleapis.com/identitytoolkit/v3/relyingparty/ https://securetoken.googleapis.com https://firestore.googleapis.com https://us-central1-astrology-automation.cloudfunctions.net; frame-src https://astrology-automation.firebaseapp.com; worker-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+          },
+          {
+            "key": "Cache-Control",
+            "value": "no-store"
+          }
+        ]
+      },
+      {
+        "source": "/pay/**",
+        "headers": [
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'none'; script-src 'self' https://www.gstatic.com; style-src 'self'; img-src 'self' https://app.bharatpatni.com; connect-src 'self' https://identitytoolkit.googleapis.com https://www.googleapis.com/identitytoolkit/v3/relyingparty/ https://securetoken.googleapis.com https://firestore.googleapis.com https://us-central1-astrology-automation.cloudfunctions.net; frame-src https://astrology-automation.firebaseapp.com; worker-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+          },
+          {
+            "key": "Cache-Control",
+            "value": "no-store"
+          }
+        ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/welcome.html",
+        "destination": "/account/",
+        "type": 301
+      },
+      {
+        "source": "/payment.html",
+        "destination": "/pay/",
+        "type": 301
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "/api/feedback",
+        "function": {
+          "functionId": "publicFeedback",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/site-chat",
+        "function": {
+          "functionId": "publicSiteChat",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/website",
+        "function": {
+          "functionId": "websiteDesk",
+          "region": "us-central1"
+        }
+      }
+    ]
+  }
+}

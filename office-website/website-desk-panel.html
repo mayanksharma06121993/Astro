@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Website management | Bharat Patni Office</title>
+<link rel="stylesheet" href="/website-desk.css?v=20261206-dashboard">
+<script defer src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+<script defer src="/website-desk.js?v=20261206-dashboard"></script>
+</head><body>
+<main><section class="heading"><div><p>Write and publish blog posts, respond to website enquiries, and review testimonials.</p></div><button id="sign-out" hidden>Sign out</button></section>
+<form id="sign-in" class="panel" hidden><h2>Office sign-in</h2><p>Use your existing office account.</p><label>Email<input name="email" type="email" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button class="primary">Sign in</button></form>
+<p id="status" role="status"></p>
+<section id="workspace" hidden><nav id="tabs" aria-label="Website management"><button data-view="enquiries" aria-current="page">Enquiries & callbacks</button><button data-view="blogs">Blog posts</button><button data-view="feedback">Testimonials</button></nav><section id="pane" class="panel" aria-live="polite"></section></section>
+</main></body></html>

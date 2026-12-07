@@ -1,0 +1,17 @@
+.portal-preferences,.portal-messages{padding:20px 0;border-bottom:1px solid #d9dfe5;min-width:0}
+.portal-preferences h2,.portal-messages h2{font-size:22px;letter-spacing:0}
+.portal-preferences .portal-check{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;gap:10px;margin:16px 0}
+.portal-check input{width:20px;height:20px;min-height:20px;padding:0;margin:0;flex:0 0 20px}
+.portal-preferences .form-grid{margin:16px 0}
+.portal-push,.portal-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:16px}
+.portal-push span,.portal-message time{font-size:13px;color:#53626b}
+.portal-message{display:grid;grid-template-columns:160px minmax(0,1fr);gap:20px;padding:22px 0;border-bottom:1px solid #d9dfe5;overflow-wrap:anywhere}
+.portal-message:not(:has(img)){grid-template-columns:minmax(0,1fr)}
+.portal-message img{width:160px;height:160px;object-fit:contain;border-radius:6px;background:#fff}
+.portal-message h3{font-size:19px;letter-spacing:0;margin:0}
+.portal-messages .receipt-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.portal-message p{white-space:pre-wrap;line-height:1.65}
+.portal-preferences button,.portal-messages button{white-space:normal}
+#portalStatus.error{color:#9e2834}
+#portalMore{margin-top:20px}
+@media(max-width:540px){.portal-message{grid-template-columns:minmax(0,1fr)}.portal-message img{width:128px;height:128px}.portal-push{align-items:flex-start;flex-direction:column}.portal-preferences h2,.portal-messages h2{font-size:20px}}

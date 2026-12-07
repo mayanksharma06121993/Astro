@@ -1,0 +1,93 @@
+.social-links{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.55rem}.social-links a{color:var(--gold);text-decoration:underline;text-underline-offset:.17em}#testimonial-list figure{margin:0}#testimonial-list blockquote{margin:0;color:var(--ivory);white-space:pre-wrap;overflow-wrap:anywhere}#testimonial-list figcaption{text-align:left;color:var(--gold);padding:.65rem 0 0;font:inherit}.review-card{margin:.8rem 0;overflow-wrap:anywhere}.review-card:hover{transform:none}.community-account-mode .account-tabs,.community-account-mode #accountContent{display:none}.community-account-mode #authPanel:not([hidden]){margin-bottom:1.5rem}.feedback-form{max-width:720px}
+.help-launcher {
+  position: fixed;
+  z-index: 8;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 54px;
+  max-width: calc(100vw - 2rem);
+  padding: .45rem 1rem .45rem .48rem;
+  border: 1px solid #f0d492;
+  border-radius: 999px;
+  background: linear-gradient(125deg, #252238, #121827);
+  color: #f8e5ad;
+  font: 700 .92rem/1.25 var(--sans);
+  box-shadow: 0 8px 30px #0009, inset 0 0 0 3px #ffffff0a;
+  transition: transform .18s ease, background-color .18s ease, box-shadow .18s ease;
+}
+.help-launcher:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 34px #000b, 0 0 18px #eccc8460;
+}
+.help-launcher-icon {
+  position: relative;
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  border-radius: 50%;
+  background: #ebca88;
+  color: #171a29;
+}
+.help-launcher-icon::before {
+  content: '';
+  width: 20px;
+  height: 15px;
+  border: 1.5px solid currentColor;
+  border-radius: 7px 7px 7px 3px;
+  transform: translateY(-1px);
+}
+.help-launcher-icon::after {
+  content: '';
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  left: 10px;
+  bottom: 8px;
+  border-left: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: skewY(-26deg);
+  background: #ebca88;
+}
+.help-launcher-star { position: absolute; top: 9px; left: 13px; font-size: .8rem; }
+.help-dialog {
+  inset: auto 1rem 4.8rem auto;
+  margin: 0;
+  width: min(430px, calc(100% - 2rem));
+  max-height: calc(100dvh - 6rem);
+  overflow: auto;
+  background: var(--panel);
+  color: var(--ivory);
+  border: 1px solid #eccc8485;
+  border-radius: 16px;
+  padding: clamp(.85rem, 3vw, 1.2rem);
+  box-shadow: 0 16px 48px #0009;
+}
+.help-dialog::backdrop { background: #05071688; }
+.help-heading { display: flex; align-items: center; justify-content: space-between; gap: .65rem; }
+.help-heading h2 { font-size: clamp(1.35rem, 5vw, 1.7rem); margin: 0; }
+.help-heading button { width: 44px; height: 44px; padding: 0; flex: 0 0 44px; font-size: 1rem; }
+.help-intro { margin: .45rem 0 .9rem; font-size: .93rem; }
+.help-faq { border: 1px solid #ffffff35; border-radius: 10px; background: #080e1b55; }
+.help-faq > summary, .help-faq-item > summary { cursor: pointer; padding: .48rem .7rem; }
+.help-faq > summary { color: var(--gold); font-weight: 700; }
+.help-suggestions { max-height: min(31dvh, 12rem); overflow: auto; }
+.help-faq-item { border-top: 1px solid #ffffff23; font-size: .9rem; }
+.help-faq-item > summary:hover { color: var(--gold); }
+.help-faq-answer { padding: 0 .75rem .65rem; }
+.help-faq-answer p { margin: .2rem 0 .4rem; }
+.help-faq-answer a { color: var(--gold); }
+.help-conversation { max-height: 29dvh; overflow: auto; overflow-wrap: anywhere; }
+.help-conversation:not(:empty) { margin: .6rem 0; }
+.help-reply, .help-question { background: var(--ink); border-radius: 6px; padding: .55rem .7rem; margin: .35rem 0; }
+.help-reply p { margin: 0 0 .45rem; }
+.help-question { color: var(--gold); }
+.help-form { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: end; gap: .45rem; margin-top: .9rem; }
+.help-form label { margin: 0; }
+.help-form .help-ai { grid-column: 1/-1; display: flex; align-items: start; font-size: .84rem; }
+.help-ai input { width: auto; }
+.help-form .button { padding-inline: .7rem; }

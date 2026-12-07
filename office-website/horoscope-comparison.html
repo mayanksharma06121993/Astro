@@ -1,0 +1,15 @@
+<details class="horoscope-comparison">
+<summary style="cursor:pointer;padding:12px">Compare with a second Grah/Rashi filter</summary>
+<div class="horoscope-data-filterbar">
+<div id="horoscopeComparisonRows" class="horoscope-transit-filter-rows"></div>
+<button type="button" onclick="addHoroscopeComparisonFilter()">Add Option</button>
+<select id="horoscopeComparisonMode" aria-label="Comparison match mode" onchange="renderHoroscopeComparison()">
+<option value="all">Match All Options</option><option value="any">Match Any Option</option>
+</select>
+<select id="horoscopeComparisonSort" aria-label="Comparison sort" onchange="renderHoroscopeComparison()">
+<option value="id">ID</option><option value="name">Name A-Z</option><option value="client">Client A-Z</option><option value="dob">DOB</option>
+</select>
+<button type="button" onclick="clearHoroscopeComparison()">Clear comparison filters</button>
+</div>
+<div id="horoscopeComparisonResults"></div>
+</details>

@@ -1,0 +1,8 @@
+{
+  "functions": [{
+    "source": "functions-site",
+    "codebase": "public-site",
+    "disallowLegacyRuntimeConfig": true,
+    "ignore": ["node_modules", ".git", "firebase-debug.log", "*.local"]
+  }]
+}

@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Bharat Patni WhatsApp Share",
+  "version": "0.2.14",
+  "host_permissions": [
+    "https://web.whatsapp.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://app.bharatpatni.com/dashboard.html*"
+      ],
+      "js": [
+        "dashboard.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://web.whatsapp.com/*"
+      ],
+      "js": [
+        "whatsapp.js"
+      ]
+    }
+  ],
+  "options_page": "qa.html"
+}
